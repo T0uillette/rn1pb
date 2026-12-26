@@ -60,7 +60,7 @@ Une fois les deux réponses obtenues, en te fondant uniquement sur le contenu de
    - Les cadres (cadres.md) : dirigeants, figures et responsables nationaux ;
    - Les affaires judiciaires (crimes-et-delits.md) : affaires, signalements et poursuites ;
    - Les membres du parti (membres.md) : élus, candidats, militants et collaborateurs ;
-   - Leurs votes à l’assemblée (votes.md) : votes du groupe RN à l’Assemblée nationale ;
+   - Leurs votes au Parlement (votes.md) : votes des élus RN à l’Assemblée nationale et au Sénat ;
    - L’histoire du parti (histoire.md) : origines du parti et paroles de ses fondateurs ;
    - Leurs positions (positions.md) : positions affichées sur des sujets de société ;
    - Ce qu’ils font à l’échelle locale (gestion-locale.md) : mairies et élus locaux RN ;

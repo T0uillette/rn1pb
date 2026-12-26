@@ -1,8 +1,8 @@
 ---
-titre: "Leurs votes à l'assemblée"
+titre: "Leurs votes au Parlement"
 titre_court: "Les votes"
 ordre: 5
-description: "Comment le groupe RN vote à l’Assemblée nationale."
+description: "Comment les élus RN votent à l’Assemblée nationale et au Sénat."
 ---
 
 - [Un outil pour suivre ce que le RN vote à l'assemblée](https://www.leurs-votes.fr/#explorer?groupe=rn)
@@ -34,3 +34,13 @@ description: "Comment le groupe RN vote à l’Assemblée nationale."
 	- [En nouvelle lecture, l’Assemblée retient des dérogations sous condition de travaux au lieu de la suppression des interdictions défendue par le RN](https://www.batiweb.com/actualites/legislation/passoires-thermiques-assouplissement-calendrier-location-49787) [[A]](https://archive.ph/8eraP)
 - [Le RN renonce à censurer un budget qu’il juge « mauvais » et « injuste »](https://www.huffingtonpost.fr/politique/article/le-rn-s-eloigne-d-une-censure-du-gouvernement-lecornu-et-ouvre-la-voie-a-l-adoption-d-un-budget-avant-noel_372705.html) [[A]](https://web.archive.org/web/20261214080630/https://www.huffingtonpost.fr/politique/article/le-rn-s-eloigne-d-une-censure-du-gouvernement-lecornu-et-ouvre-la-voie-a-l-adoption-d-un-budget-avant-noel_372705.html)
 	- [Budgets 2027 : aucun député RN ne vote les quatre motions de censure du 16 décembre 2026](https://www.humanite.fr/politique/motion-de-censure/budgets-2027-lecornu-echappe-aux-deux-premieres-motions-de-censure-de-la-journee-grace-a-labstention-du-rn) [[A]](https://archive.ph/7bL98)
+- [Pouvoir d’achat : 66 députés RN votent contre l’indexation des salaires du secteur privé sur l’inflation](https://www.assemblee-nationale.fr/dyn/16/scrutins/40) [[A]](https://archive.ph/xjF2s)
+- [68 députés RN votent contre une contribution exceptionnelle sur les superprofits des grandes entreprises destinée à financer les retraites](https://www.assemblee-nationale.fr/dyn/17/scrutins/188) [[A]](https://archive.ph/YR5ct)
+- [67 députés RN votent contre une contribution exceptionnelle de 16 % sur les dividendes pour financer les retraites](https://www.assemblee-nationale.fr/dyn/17/scrutins/189) [[A]](https://archive.ph/SMmo2)
+- [Retraites : 91 députés RN votent contre un amendement de la gauche visant à financer le retour de l’âge légal de départ à 62 ans](https://www.huffingtonpost.fr/politique/article/budget-l-amendement-abrogeant-la-reforme-des-retraites-rejete-par-le-bloc-central-et-le-rn_241540.html) [[A]](https://archive.ph/S0mBc)
+	- [Détail du scrutin du 29 octobre 2024](https://www.assemblee-nationale.fr/dyn/17/scrutins/182) [[A]](https://archive.ph/nTXs7)
+- [Budget 2027 : les sénateurs RN et leurs alliés votent une réduction de 400 millions d’euros des crédits de l’aide médicale d’État](https://www.leparisien.fr/politique/porte-par-lr-et-appuye-par-le-rn-le-senat-vote-la-reduction-du-budget-de-lame-laide-medicale-detat-pour-les-sans-papiers-04-12-2026-OZMVF35TGZAVPNHTLJ27H5TKXQ.php) [[A]](https://archive.ph/cVf6A)
+	- [Les 15 membres du groupe RN-UDR votent pour cette réduction](https://www.senat.fr/scrutin-public/2026/scr2026-220.html) [[A]](https://archive.ph/09fUB)
+- [72 députés RN votent pour supprimer la réduction d’impôt sur les dons aux associations dont des adhérents sont condamnés notamment pour intrusion dans des élevages ou des abattoirs](https://www.assemblee-nationale.fr/dyn/17/scrutins/3730) [[A]](https://archive.ph/dXU7h)
+- [27 députés RN votent contre un amendement visant à accompagner la fin de l’élevage industriel au profit de l’élevage extensif et pastoral](https://www.assemblee-nationale.fr/dyn/16/scrutins/3742) [[A]](https://archive.ph/PnfIC)
+- [68 députés RN votent contre une hausse à 35 % de l’impôt sur les sociétés pour les grands élevages soumis à autorisation environnementale](https://www.assemblee-nationale.fr/dyn/17/scrutins/3217) [[A]](https://archive.ph/2bUVi)
