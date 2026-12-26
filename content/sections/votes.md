@@ -1,8 +1,8 @@
 ---
-titre: "Leurs votes à l'assemblée"
+titre: "Leurs votes au Parlement"
 titre_court: "Les votes"
 ordre: 5
-description: "Comment le groupe RN vote à l’Assemblée nationale."
+description: "Comment les élus RN votent à l’Assemblée nationale et au Sénat."
 ---
 
 - [Un outil pour suivre ce que le RN vote à l'assemblée](https://www.leurs-votes.fr/#explorer?groupe=rn)
@@ -39,3 +39,8 @@ description: "Comment le groupe RN vote à l’Assemblée nationale."
 - [67 députés RN votent contre une contribution exceptionnelle de 16 % sur les dividendes pour financer les retraites](https://www.assemblee-nationale.fr/dyn/17/scrutins/189) [[A]](https://archive.ph/SMmo2)
 - [Retraites : 91 députés RN votent contre un amendement de la gauche visant à financer le retour de l’âge légal de départ à 62 ans](https://www.huffingtonpost.fr/politique/article/budget-l-amendement-abrogeant-la-reforme-des-retraites-rejete-par-le-bloc-central-et-le-rn_241540.html) [[A]](https://archive.ph/S0mBc)
 	- [Détail du scrutin du 29 octobre 2024](https://www.assemblee-nationale.fr/dyn/17/scrutins/182) [[A]](https://archive.ph/nTXs7)
+- [Budget 2027 : les sénateurs RN et leurs alliés votent une réduction de 400 millions d’euros des crédits de l’aide médicale d’État](https://www.leparisien.fr/politique/porte-par-lr-et-appuye-par-le-rn-le-senat-vote-la-reduction-du-budget-de-lame-laide-medicale-detat-pour-les-sans-papiers-04-12-2026-OZMVF35TGZAVPNHTLJ27H5TKXQ.php) [[A]](https://archive.ph/cVf6A)
+	- [Les 15 membres du groupe RN-UDR votent pour cette réduction](https://www.senat.fr/scrutin-public/2026/scr2026-220.html) [[A]](https://archive.ph/09fUB)
+- [72 députés RN votent pour supprimer la réduction d’impôt sur les dons aux associations dont des adhérents sont condamnés notamment pour intrusion dans des élevages ou des abattoirs](https://www.assemblee-nationale.fr/dyn/17/scrutins/3730) [[A]](https://archive.ph/dXU7h)
+- [27 députés RN votent contre un amendement visant à accompagner la fin de l’élevage industriel au profit de l’élevage extensif et pastoral](https://www.assemblee-nationale.fr/dyn/16/scrutins/3742) [[A]](https://archive.ph/PnfIC)
+- [68 députés RN votent contre une hausse à 35 % de l’impôt sur les sociétés pour les grands élevages soumis à autorisation environnementale](https://www.assemblee-nationale.fr/dyn/17/scrutins/3217) [[A]](https://archive.ph/2bUVi)
